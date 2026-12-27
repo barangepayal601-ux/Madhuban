@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Confirmation — Madhuban Restaurant</title>
+  <link rel="icon" href="../../public/madhuban-logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../../assets/css/customer.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="../../public/madhuban-logo.svg" alt="Madhuban Restaurant Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Madhuban Restaurant</span>
+          <span class="brand-tagline">Good Food. Good Mood.</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-outline btn-sm">Back to Menu</a>
+        <a href="../../owner/dashboard/index.html" class="owner-mini-link">Owner View</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="confirm-wrap" id="confirm-container">
+    <div class="loading-box">
+      <div class="spinner"></div>
+      <p>Fetching your order confirmation…</p>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../../config.js"></script>
+  <script src="../../assets/js/seed-data.js"></script>
+  <script src="../../assets/js/ui.js"></script>
+  <script src="../../assets/js/db.js"></script>
+  <script src="../../assets/js/order-confirm.js"></script>
+</body>
+</html>

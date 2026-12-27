@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img" aria-label="Madhuban Restaurant Logo">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CA6B"/>
+      <stop offset="50%" stop-color="#D9A441"/>
+      <stop offset="100%" stop-color="#A8741F"/>
+    </linearGradient>
+    <radialGradient id="bgGrad" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#3A281C"/>
+      <stop offset="100%" stop-color="#17120F"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer medallion -->
+  <circle cx="140" cy="140" r="134" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="3.5"/>
+  <circle cx="140" cy="140" r="124" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="3 4" opacity="0.75"/>
+  <circle cx="140" cy="140" r="118" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" opacity="0.9"/>
+
+  <!-- Subtle corner ornamental diamonds -->
+  <g fill="url(#goldGrad)">
+    <polygon points="140,12 144,18 140,24 136,18"/>
+    <polygon points="140,256 144,262 140,268 136,262"/>
+    <polygon points="12,140 18,136 24,140 18,144"/>
+    <polygon points="256,140 262,136 268,140 262,144"/>
+  </g>
+
+  <!-- Royal Lotus / Flame Crest -->
+  <g transform="translate(140, 96)">
+    <!-- Center petal -->
+    <path d="M0,-44 C10,-26 12,-10 0,6 C-12,-10 -10,-26 0,-44 Z" fill="url(#goldGrad)"/>
+    <!-- Inner side petals -->
+    <path d="M-2,6 C-18,-2 -28,-18 -26,-32 C-14,-24 -6,-10 -2,6 Z" fill="url(#goldGrad)" opacity="0.92"/>
+    <path d="M2,6 C18,-2 28,-18 26,-32 C14,-24 6,-10 2,6 Z" fill="url(#goldGrad)" opacity="0.92"/>
+    <!-- Outer sweeping petals -->
+    <path d="M-4,8 C-28,6 -42,-8 -46,-20 C-30,-16 -14,-6 -4,8 Z" fill="url(#goldGrad)" opacity="0.78"/>
+    <path d="M4,8 C28,6 42,-8 46,-20 C30,-16 14,-6 4,8 Z" fill="url(#goldGrad)" opacity="0.78"/>
+    <!-- Decorative stem arc / bowl -->
+    <path d="M-36,14 Q0,28 36,14" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="0" cy="21" r="2.8" fill="url(#goldGrad)"/>
+    <circle cx="-18" cy="18" r="1.6" fill="url(#goldGrad)"/>
+    <circle cx="18" cy="18" r="1.6" fill="url(#goldGrad)"/>
+  </g>
+
+  <!-- Brand Name -->
+  <text x="140" y="160" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" letter-spacing="4" fill="#F3E9D8">MADHUBAN</text>
+
+  <!-- Hairline divider -->
+  <line x1="68" y1="173" x2="112" y2="173" stroke="url(#goldGrad)" stroke-width="1.2"/>
+  <polygon points="140,169 144,173 140,177 136,173" fill="url(#goldGrad)"/>
+  <line x1="168" y1="173" x2="212" y2="173" stroke="url(#goldGrad)" stroke-width="1.2"/>
+
+  <!-- Subtitle -->
+  <text x="140" y="196" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" letter-spacing="5" fill="url(#goldGrad)">RESTAURANT</text>
+
+  <!-- Tagline -->
+  <text x="140" y="220" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.2" letter-spacing="2.2" fill="#D4C3AA" opacity="0.9">GOOD FOOD · GOOD MOOD</text>
+</svg>

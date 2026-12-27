@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhuban Restaurant — Good Food. Good Mood.</title>
+  <link rel="icon" href="public/madhuban-logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <style>
+    .hub-wrap {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 18px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hub-bg {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.22;
+      filter: blur(3px);
+      z-index: 0;
+    }
+    .hub-card {
+      position: relative;
+      z-index: 2;
+      width: min(100%, 640px);
+      background: rgba(23, 18, 15, 0.9);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-xl);
+      padding: 44px 36px;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+    }
+    .hub-logo {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      box-shadow: 0 0 0 2px var(--gold-border), 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+    .hub-card h1 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 6px; }
+    .hub-tagline {
+      color: var(--gold-bright);
+      font-size: 0.85rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin: 0 0 20px;
+    }
+    .hub-desc { color: var(--cream-muted); margin: 0 auto 28px; max-width: 480px; }
+    .hub-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 28px; }
+    .qr-demo-strip {
+      border-top: 1px solid var(--line);
+      padding-top: 20px;
+    }
+    .qr-demo-strip p { font-size: 0.78rem; color: var(--cream-subtle); margin: 0 0 12px; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; }
+    .qr-demo-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+    .qr-chip {
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      background: var(--secondary);
+      border: 1px solid var(--gold-border);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--gold-bright);
+      transition: background 0.2s, transform 0.2s;
+    }
+    .qr-chip:hover { background: var(--gold); color: #17120F; transform: translateY(-1px); }
+  </style>
+</head>
+<body>
+  <div class="hub-wrap">
+    <img src="assets/images/hero-feast.jpg" alt="" class="hub-bg" aria-hidden="true" />
+    <main class="hub-card">
+      <img src="public/madhuban-logo.svg" alt="Madhuban Restaurant Logo" class="hub-logo" />
+      <h1>Madhuban Restaurant</h1>
+      <p class="hub-tagline">Good Food · Good Mood</p>
+      <p class="hub-desc">
+        Authentic Indian dining crafted with heirloom spices, clay-oven breads, and warm hospitality.
+        Open the digital menu to order right from your table, or enter the Owner Dashboard to manage live orders.
+      </p>
+      <div class="hub-actions">
+        <a href="r/madhuban-restaurant/index.html?table=T01" class="btn btn-gold">Open Customer Menu</a>
+        <a href="owner/login/index.html" class="btn btn-outline">Owner Login &amp; Dashboard</a>
+      </div>
+      <div class="qr-demo-strip">
+        <p>Simulate Scanning a Table QR Code</p>
+        <div class="qr-demo-links">
+          <a href="r/madhuban-restaurant/index.html?table=T01" class="qr-chip">Table T01</a>
+          <a href="r/madhuban-restaurant/index.html?table=T02" class="qr-chip">Table T02</a>
+          <a href="r/madhuban-restaurant/index.html?table=T03" class="qr-chip">Table T03</a>
+          <a href="r/madhuban-restaurant/index.html?table=T05" class="qr-chip">Table T05</a>
+          <a href="r/madhuban-restaurant/index.html?table=T07" class="qr-chip">Table T07</a>
+          <a href="r/madhuban-restaurant/index.html?table=T10" class="qr-chip">Table T10</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Owner Login — Madhuban Restaurant</title>
+  <link rel="icon" href="../../public/madhuban-logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../../assets/css/owner.css" />
+</head>
+<body class="login-page">
+  <main class="login-shell">
+    <div class="login-brand">
+      <img src="../../public/madhuban-logo.svg" alt="Madhuban Restaurant Logo" />
+      <h1>Owner Portal</h1>
+      <p>Madhuban Restaurant · Kitchen &amp; Order Management</p>
+    </div>
+
+    <div id="login-mode-banner" class="login-banner"></div>
+    <div id="login-error" class="login-error" role="alert"></div>
+
+    <form id="owner-login-form" class="login-form">
+      <div class="field">
+        <label for="login-email">Email Address</label>
+        <input type="email" id="login-email" class="input" placeholder="owner@madhubanrestaurant.com" autocomplete="email" required />
+      </div>
+
+      <div class="field">
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" class="input" placeholder="Enter your password" autocomplete="current-password" required />
+      </div>
+
+      <button type="submit" class="btn btn-gold" id="login-submit-btn" style="width:100%; margin-top:4px;">
+        Sign In to Dashboard
+      </button>
+
+      <button type="button" class="btn btn-outline" id="demo-enter-btn" style="width:100%; display:none;">
+        Enter Demo Dashboard (No Setup Needed)
+      </button>
+    </form>
+
+    <div class="login-footer-links">
+      <a href="../../r/madhuban-restaurant/index.html">← Customer Menu</a>
+      <a href="../../index.html">QR Table Hub</a>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../../config.js"></script>
+  <script src="../../assets/js/seed-data.js"></script>
+  <script src="../../assets/js/ui.js"></script>
+  <script src="../../assets/js/db.js"></script>
+  <script src="../../assets/js/owner-login.js"></script>
+</body>
+</html>
