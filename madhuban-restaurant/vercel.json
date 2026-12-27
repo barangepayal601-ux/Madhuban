@@ -1,10 +1,4 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false,
-  "rewrites": [
-    { "source": "/r/madhuban-restaurant", "destination": "/r/madhuban-restaurant/index.html" },
-    { "source": "/r/madhuban-restaurant/order", "destination": "/r/madhuban-restaurant/order.html" },
-    { "source": "/owner/login", "destination": "/owner/login/index.html" },
-    { "source": "/owner/dashboard", "destination": "/owner/dashboard/index.html" }
-  ]
+  "outputDirectory": ".",
+  "trailingSlash": true
 }

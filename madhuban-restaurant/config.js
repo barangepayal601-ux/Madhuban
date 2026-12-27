@@ -11,10 +11,10 @@
  */
 window.MADHUBAN_CONFIG = {
   // Example: "https://abcdefghijklmno.supabase.co"
-  SUPABASE_URL: "",
+  SUPABASE_URL: "https://cqqfqgasakmznicvtjjg.supabase.co/rest/v1/",
 
   // Example: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..." (anon / publishable key ONLY)
-  SUPABASE_ANON_KEY: "",
+  SUPABASE_ANON_KEY: "sb_publishable_KlWy5Eti2POsJfYgaTfbPw_Mgpw59ji",
 
   // Must match public.restaurants.slug in your Supabase database
   RESTAURANT_SLUG: "madhuban-restaurant",
